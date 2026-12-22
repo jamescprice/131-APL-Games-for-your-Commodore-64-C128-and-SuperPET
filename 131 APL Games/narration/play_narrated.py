@@ -184,6 +184,7 @@ class NarratedVideoPlayer:
                     self.update(decoder.stdout)
                     clock.tick(60)
             finally:
+                pygame.time.wait(3000)
                 pygame.quit()
                 decoder.terminate()
                 decoder.wait()
